@@ -4,6 +4,8 @@ Jednoduchá desková hra pro děti, která spojuje dobrodružství, náhodu a pr
 
 Hru jsem původně vytvořil pro své vnučky s pomocí umělé inteligence. Rozhodl jsem se ji dát volně k dispozici všem, kteří si chtějí hrát, učit se a třeba si vytvořit i vlastní verzi.
 
+[![Herní plán – Cesta za pokladem](herni-plan/cesta_za_pokladem_a3_300dpi.png)](herni-plan/cesta_za_pokladem_plan.pdf)
+
 ## Co budete potřebovat
 
 - Vytištěný herní plán (ideálně A3).
@@ -24,13 +26,24 @@ Vyhrává ten, kdo se jako první dostane k pokladu. Pravidla si můžete upravi
 
 ## Materiály ke stažení
 
-Materiály budou doplněny.
+### Herní plán
+
+- [Herní plán k tisku (PDF)](herni-plan/cesta_za_pokladem_plan.pdf)
+- [Herní plán A3, 300 DPI (PNG)](herni-plan/cesta_za_pokladem_a3_300dpi.png)
+
+### Kartičky
+
+- [Matematika (PDF)](karticky/matematika.pdf)
+- [Poznávání hodin (PDF)](karticky/hodiny.pdf)
+- [Ilustrovaný návod na výrobu kartiček (PNG)](navody/cesta_za_pokladem_navod_na_karticky.png)
 
 ## Jak vyrobit kartičky
 
 Kartičky vytiskněte jednostranně na A4 v měřítku 100 %. Vystřihněte je podél plných čar a přeložte podél přerušované čáry potištěnou stranou ven. Po přeložení mají rozměr 90 × 50 mm (formát vizitky). K laminování můžete využít kapsičky 95 × 60 mm.
 
 Na zadní straně je správná odpověď, takže děti mohou hrát samostatně.
+
+![Ilustrovaný návod na výrobu kartiček](navody/cesta_za_pokladem_navod_na_karticky.png)
 
 ## Vytvořte si vlastní kartičky
 
