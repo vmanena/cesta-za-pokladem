@@ -6,7 +6,7 @@ Hru jsem původně vytvořil pro své vnučky s pomocí umělé inteligence. Roz
 
 Kromě hotových sad si můžete pomocí [generátoru kartiček](https://vmanena.github.io/cesta-za-pokladem/generator/) snadno vytvořit vlastní kartičky s libovolnými otázkami a odpověďmi. Stačí zadat obsah a vytisknout – zdarma a bez registrace.
 
-[![Herní plán – Cesta za pokladem](herni-plan/cesta_za_pokladem_a3_300dpi.png)](herni-plan/cesta_za_pokladem_plan.pdf)
+[![Herní plán – Cesta za pokladem](herni-plan/cesta_za_pokladem_nahled.jpg)](herni-plan/cesta_za_pokladem_plan.pdf)
 
 ## Co budete potřebovat
 
