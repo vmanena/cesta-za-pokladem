@@ -48,6 +48,8 @@ Na zadní straně je správná odpověď, takže děti mohou hrát samostatně.
 
 ## Vytvořte si vlastní kartičky
 
+[Otevřít generátor kartiček](https://vmanena.github.io/cesta-za-pokladem/generator/) – vytvořte si vlastní sadu otázek a odpovědí ve stejném grafickém stylu, připravenou k tisku.
+
 Herní plán je univerzální. Stačí vyměnit kartičky a můžete procvičovat matematiku, hodiny, češtinu, cizí jazyky, poznávání přírody nebo hádanky.
 
 Vlastní verze hry i nové tematické sady jsou vítány. Repozitář můžete forknout a o své úpravy se podělit prostřednictvím pull requestu.
