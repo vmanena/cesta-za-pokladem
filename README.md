@@ -54,7 +54,7 @@ Kartičky vytiskněte jednostranně na A4 v měřítku 100 %. Vystřihněte je p
 
 Na zadní straně je správná odpověď, takže děti mohou hrát samostatně.
 
-![Ilustrovaný návod na výrobu kartiček](navody/cesta_za_pokladem_navod_na_karticky.png)
+[![Ilustrovaný návod na výrobu kartiček](navody/cesta_za_pokladem_navod_nahled.jpg)](navody/cesta_za_pokladem_navod_na_karticky.png)
 
 ## Licence
 
