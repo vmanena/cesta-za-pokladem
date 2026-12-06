@@ -35,6 +35,7 @@ Vyhrává ten, kdo se jako první dostane k pokladu. Pravidla si můžete upravi
 
 - [Matematika (PDF)](karticky/matematika.pdf)
 - [Poznávání hodin (PDF)](karticky/hodiny.pdf)
+- [Angličtina – jednoduchá slovíčka (PDF)](karticky/anglictina.pdf)
 - [Ilustrovaný návod na výrobu kartiček (PNG)](navody/cesta_za_pokladem_navod_na_karticky.png)
 
 ## Jak vyrobit kartičky
