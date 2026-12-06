@@ -4,6 +4,8 @@ Jednoduchá desková hra pro děti, která spojuje dobrodružství, náhodu a pr
 
 Hru jsem původně vytvořil pro své vnučky s pomocí umělé inteligence. Rozhodl jsem se ji dát volně k dispozici všem, kteří si chtějí hrát, učit se a třeba si vytvořit i vlastní verzi.
 
+Kromě hotových sad si můžete pomocí [generátoru kartiček](https://vmanena.github.io/cesta-za-pokladem/generator/) snadno vytvořit vlastní kartičky s libovolnými otázkami a odpověďmi. Stačí zadat obsah a vytisknout – zdarma a bez registrace.
+
 [![Herní plán – Cesta za pokladem](herni-plan/cesta_za_pokladem_a3_300dpi.png)](herni-plan/cesta_za_pokladem_plan.pdf)
 
 ## Co budete potřebovat
