@@ -2,7 +2,7 @@
 
 Jednoduchá desková hra pro děti, která spojuje dobrodružství, náhodu a procvičování znalostí.
 
-Hru jsem původně vytvořil pro své vnučky. Rozhodl jsem se ji dát volně k dispozici všem, kteří si chtějí hrát, učit se a třeba si vytvořit i vlastní verzi.
+Hru jsem původně vytvořil pro své vnučky s pomocí umělé inteligence. Rozhodl jsem se ji dát volně k dispozici všem, kteří si chtějí hrát, učit se a třeba si vytvořit i vlastní verzi.
 
 ## Co budete potřebovat
 
