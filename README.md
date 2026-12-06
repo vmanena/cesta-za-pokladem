@@ -51,6 +51,12 @@ Herní plán je univerzální. Stačí vyměnit kartičky a můžete procvičova
 
 Vlastní verze hry i nové tematické sady jsou vítány. Repozitář můžete forknout a o své úpravy se podělit prostřednictvím pull requestu.
 
+## ☕ Pozvěte mě na kafe
+
+Pokud vám hra udělala radost a chcete podpořit vznik dalších podobných her a pomůcek, můžete mi koupit kafe. Hra je a zůstane zdarma.
+
+[![Koupit Václavovi kafe](https://img.shields.io/badge/Koupit_Václavovi_kafe-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/vmanena)
+
 ## Licence
 
 Hra je zveřejněna pod licencí [WTFPL](https://wtfpl.cz/). Můžete ji používat, kopírovat, upravovat, tisknout, rozšiřovat a sdílet.
