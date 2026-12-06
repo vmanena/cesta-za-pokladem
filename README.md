@@ -38,14 +38,6 @@ Vyhrává ten, kdo se jako první dostane k pokladu. Pravidla si můžete upravi
 - [Angličtina – jednoduchá slovíčka (PDF)](karticky/anglictina.pdf)
 - [Ilustrovaný návod na výrobu kartiček (PNG)](navody/cesta_za_pokladem_navod_na_karticky.png)
 
-## Jak vyrobit kartičky
-
-Kartičky vytiskněte jednostranně na A4 v měřítku 100 %. Vystřihněte je podél plných čar a přeložte podél přerušované čáry potištěnou stranou ven. Po přeložení mají rozměr 90 × 50 mm (formát vizitky). K laminování můžete využít kapsičky 95 × 60 mm.
-
-Na zadní straně je správná odpověď, takže děti mohou hrát samostatně.
-
-![Ilustrovaný návod na výrobu kartiček](navody/cesta_za_pokladem_navod_na_karticky.png)
-
 ## Vytvořte si vlastní kartičky
 
 [Otevřít generátor kartiček](https://vmanena.github.io/cesta-za-pokladem/generator/) – vytvořte si vlastní sadu otázek a odpovědí ve stejném grafickém stylu, připravenou k tisku.
@@ -53,6 +45,14 @@ Na zadní straně je správná odpověď, takže děti mohou hrát samostatně.
 Herní plán je univerzální. Stačí vyměnit kartičky a můžete procvičovat matematiku, hodiny, češtinu, cizí jazyky, poznávání přírody nebo hádanky.
 
 Vlastní verze hry i nové tematické sady jsou vítány. Repozitář můžete forknout a o své úpravy se podělit prostřednictvím pull requestu.
+
+## Jak vyrobit kartičky
+
+Kartičky vytiskněte jednostranně na A4 v měřítku 100 %. Vystřihněte je podél plných čar a přeložte podél přerušované čáry potištěnou stranou ven. Po přeložení mají rozměr 90 × 50 mm (formát vizitky). K laminování můžete využít kapsičky 95 × 60 mm.
+
+Na zadní straně je správná odpověď, takže děti mohou hrát samostatně.
+
+![Ilustrovaný návod na výrobu kartiček](navody/cesta_za_pokladem_navod_na_karticky.png)
 
 ## Licence
 
