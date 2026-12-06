@@ -1,2 +1,51 @@
-# cesta-za-pokladem
-Otevřená desková hra pro děti s vyměnitelnými kartičkami s úkoly. Vytiskněte si ji, hrajte a tvořte vlastní verze.
+# 🏆 Cesta za pokladem
+
+Jednoduchá desková hra pro děti, která spojuje dobrodružství, náhodu a procvičování znalostí.
+
+Hru jsem původně vytvořil pro své vnučky. Rozhodl jsem se ji dát volně k dispozici všem, kteří si chtějí hrát, učit se a třeba si vytvořit i vlastní verzi.
+
+## Co budete potřebovat
+
+- Vytištěný herní plán (ideálně A3).
+- Figurku pro každého hráče.
+- Šestistěnnou kostku.
+- Kartičky s úkoly.
+
+## Jak se hraje
+
+Hráči se střídají v házení kostkou a postupují po cestě za pokladem.
+
+- **Zelená čísla:** posuňte se o uvedený počet políček dopředu.
+- **Červená čísla:** vraťte se o uvedený počet políček zpět.
+- **Bažina:** jedno kolo nehrajete.
+- **Zastávka s úkolem:** zastavte se, i když byste ji mohli přeskočit. V následujícím tahu si vytáhněte kartičku a hoďte kostkou. Pokud odpovíte správně, postupujete o hozený počet políček dopředu. Pokud odpovíte špatně, vracíte se o stejný počet políček zpět.
+
+Vyhrává ten, kdo se jako první dostane k pokladu. Pravidla si můžete upravit podle věku a schopností hráčů.
+
+## Materiály ke stažení
+
+Materiály budou doplněny.
+
+## Jak vyrobit kartičky
+
+Kartičky vytiskněte jednostranně na A4 v měřítku 100 %. Vystřihněte je podél plných čar a přeložte podél přerušované čáry potištěnou stranou ven. Po přeložení mají rozměr 90 × 50 mm (formát vizitky). K laminování můžete využít kapsičky 95 × 60 mm.
+
+Na zadní straně je správná odpověď, takže děti mohou hrát samostatně.
+
+## Vytvořte si vlastní kartičky
+
+Herní plán je univerzální. Stačí vyměnit kartičky a můžete procvičovat matematiku, hodiny, češtinu, cizí jazyky, poznávání přírody nebo hádanky.
+
+Vlastní verze hry i nové tematické sady jsou vítány. Repozitář můžete forknout a o své úpravy se podělit prostřednictvím pull requestu.
+
+## Licence
+
+Hra je zveřejněna pod licencí [WTFPL](https://wtfpl.cz/). Můžete ji používat, kopírovat, upravovat, tisknout, rozšiřovat a sdílet.
+
+Zkrátka si s ní dělejte, co chcete. Hlavně si hrajte!
+
+## Autor
+
+Václav Maněna – [manena.info](https://manena.info/)
+
+Vytvořeno pro vnučky, sdíleno pro všechny.
